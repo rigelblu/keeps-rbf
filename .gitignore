@@ -6,3 +6,4 @@ rb-drive
 .build/
 .swiftpm/
 .DS_Store
+.rb-drive-remote
